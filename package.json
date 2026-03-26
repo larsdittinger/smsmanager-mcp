@@ -1,0 +1,16 @@
+{
+  "name": "smsmanager-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for sending SMS via SmsManager.cz API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["mcp", "sms", "smsmanager"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  }
+}

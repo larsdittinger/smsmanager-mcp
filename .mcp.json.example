@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "smsmanager": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/mnt/c/dev/nodejs/smsmanager-mcp/index.js"],
+      "env": {
+        "SMSMANAGER_API_KEY": "your_api_key_here"
+      }
+    }
+  }
+}
